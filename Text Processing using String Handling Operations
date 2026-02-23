@@ -1,0 +1,40 @@
+import java.util.Scanner;
+
+public class StringHandlingDemo {
+	public static void main(String[] args) {
+
+		Scanner sc = new Scanner(System.in);
+
+		System.out.print("Enter a string: ");
+		String str = sc.nextLine();
+
+		System.out.println("\nOriginal String: " + str);
+
+		// Length of string
+		System.out.println("Length of string: " + str.length());
+
+		// Uppercase and Lowercase
+		System.out.println("Uppercase: " + str.toUpperCase());
+		System.out.println("Lowercase: " + str.toLowerCase());
+
+		// Substring (Note: This will error if the input is shorter than 5 chars)
+		if (str.length() >= 5) {
+			System.out.println("Substring (0 to 5): " + str.substring(0, 5));
+		}
+
+		// Replace
+		System.out.println("Replace 'a' with '@': " + str.replace('a', '@'));
+
+		// String comparison
+		System.out.print("\nEnter another string to compare: ");
+		String str2 = sc.nextLine();
+
+		if (str.equals(str2)) {
+			System.out.println("Both strings are equal.");
+		} else {
+			System.out.println("Both strings are not equal.");
+		}
+
+		sc.close();
+	}
+}
